@@ -17,7 +17,7 @@
     <article>
         <h2>{{ $project['naam'] }}</h2>
         <p>Programmeertaal: {{ $project['taal'] }}</p>
-        <p>Omschrijving: {{ $project['omschrijving'] }}</p>
+        <p>Beschrijving: {{ $project['beschrijving'] }}</p>
         <p>link:{{ $project['link'] }}</p>
         @if ($project['afgerond'])
             <p>Status: afgerond</p>

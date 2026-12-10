@@ -16,6 +16,12 @@ Route::get('/home', function () {
 Route::get('/projecten', [ProjectController::class, 'index']);
 
 
+Route::get(
+'/projecten/aanbevolen',
+[ProjectController::class, 'aanbevolen']
+);
+
+
 Route::get('/profiel', function () {
     return view('profiel', [
         'naam' => 'Mateo',
