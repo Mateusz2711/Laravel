@@ -12,13 +12,28 @@ Route::get('/home', function () {
     return view('home');
 });
 
-
+/////////////////////projecten/////////////////
 Route::get('/projecten', [ProjectController::class, 'index']);
 
 
 Route::get(
 '/projecten/aanbevolen',
 [ProjectController::class, 'aanbevolen']
+);
+
+Route::get(
+'/projecten/beheersysteem',
+[ProjectController::class, 'beheersysteem']
+);
+
+Route::get(
+'/projecten/software',
+[ProjectController::class, 'software']
+);
+
+Route::get(
+'/projecten/webshop',
+[ProjectController::class, 'webshop']
 );
 
 
